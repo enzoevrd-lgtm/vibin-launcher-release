@@ -1,8 +1,8 @@
 {
   "homeTab": {
-    "label": "Home",
+    "label": "Accueil",
     "icon": "home_outlined",
-    "title": "Home",
+    "title": "Accueil",
     "greetingEnabled": true,
     "heroRotationSeconds": 5,
     "slides": [
@@ -10,36 +10,36 @@
         "image": "https://raw.githubusercontent.com/vibin-launcher/vibin-launcher-release/main/launcher-content/images/hero_banner.png",
         "imageFit": "cover",
         "category": "LAUNCHER",
-        "title": "VIBIN Launcher",
-        "description": "VIBIN Launcher — launcher unifié avec backend embarqué, réseau privé Tailscale et synchronisation des paramètres entre toutes tes versions.",
-        "buttonLabel": "GitHub VIBIN",
+        "title": "Zeflix Launcher",
+        "description": "Votre espace de jeu, avec toutes les fonctionnalités du launcher réunies au même endroit.",
+        "buttonLabel": "Découvrir sur GitHub",
         "buttonUrl": "https://github.com/vibin-launcher"
       },
       {
         "image": "https://raw.githubusercontent.com/vibin-launcher/vibin-launcher-release/main/launcher-content/images/vibin_apps.png",
         "imageFit": "contain",
-        "category": "SPOTLIGHT SUBMISSION",
-        "title": "VIBIN Tutorial",
-        "description": "Watch this YouTube tutorial to learn how to use VIBIN, made by Nova (@someth9ng)!",
-        "buttonLabel": "Watch Video",
+        "category": "TUTORIEL",
+        "title": "Guide du launcher",
+        "description": "Découvrez comment utiliser le launcher grâce à ce tutoriel vidéo.",
+        "buttonLabel": "Voir le tutoriel",
         "buttonUrl": "https://www.youtube.com/watch?v=a9ohl7o3c7U"
       },
       {
         "image": "https://raw.githubusercontent.com/vibin-launcher/vibin-launcher-release/main/launcher-content/images/rev.png",
         "imageFit": "contain",
-        "category": "SPOTLIGHT SUBMISSION",
-        "title": "Featured Video",
-        "description": "Monstera - Mona Vera (@vzbw)!",
-        "buttonLabel": "Watch Video",
+        "category": "À LA UNE",
+        "title": "Vidéo à la une",
+        "description": "Monstera - Mona Vera (@vzbw) !",
+        "buttonLabel": "Voir la vidéo",
         "buttonUrl": "https://www.youtube.com/watch?v=sVav-UtlDHw"
       },
       {
         "image": "https://raw.githubusercontent.com/vibin-launcher/vibin-launcher-release/main/launcher-content/images/discord.webp",
         "imageFit": "cover",
-        "category": "COMMUNITY",
-        "title": "VIBIN Discord",
-        "description": "Join the VIBIN discord for more resources, news and updates!",
-        "buttonLabel": "Join VIBIN Discord",
+        "category": "COMMUNAUTÉ",
+        "title": "Rejoindre la communauté",
+        "description": "Retrouvez la communauté sur Discord pour découvrir des ressources, des actualités et des mises à jour.",
+        "buttonLabel": "Rejoindre Discord",
         "buttonUrl": "https://discord.gg/syNgzz9Yry"
       }
     ],
